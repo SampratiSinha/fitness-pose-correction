@@ -73,7 +73,7 @@ Joint angles (elbow, knee, hip, body line, torso lean) are compared with the mea
 One person, side view, good lighting; small reference set (about 6 photos per exercise); angles are 2D; "incorrect" photos were chosen manually; MediaPipe and OpenPose agree less at the hips and knees than at other joints.
 
 ## Documentation
-- Project report: [PDF]docs/Project Report.pdf | [Word](https://github.com/SampratiSinha/fitness-pose-correction/raw/main/docs/Project_Report.docx)
+- Project report: [PDF]"docs/Project Report.pdf" | [Word](https://github.com/SampratiSinha/fitness-pose-correction/raw/main/docs/Project_Report.docx)
 - Literature survey: [PDF](https://github.com/SampratiSinha/fitness-pose-correction/raw/main/docs/Literature_Survey.pdf) | [Word](https://github.com/SampratiSinha/fitness-pose-correction/raw/main/docs/Literature_Survey.docx)
 - [MediaPipe vs OpenPose results (spreadsheet, download)](https://github.com/SampratiSinha/fitness-pose-correction/raw/main/docs/HPE_Comparison_MediaPipe_vs_OpenPose.xlsx)
 
