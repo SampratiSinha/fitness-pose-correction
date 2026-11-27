@@ -74,7 +74,7 @@ One person, side view, good lighting; small reference set (about 6 photos per ex
 
 ## Documentation
 - Project report: [PDF](https://github.com/SampratiSinha/fitness-pose-correction/blob/7c80b501631fa7c06accb44b90460e7b93fe2478/docs/Project%20Report.pdf) | [Word](https://github.com/SampratiSinha/fitness-pose-correction/raw/main/docs/Project_Report.docx)
-- Literature survey: [PDF](https://github.com/SampratiSinha/fitness-pose-correction/raw/main/docs/Literature_Survey.pdf) | [Word](https://github.com/SampratiSinha/fitness-pose-correction/blob/main/docs/Literature_Survey.docx)
+- Literature survey: [PDF](https://github.com/SampratiSinha/fitness-pose-correction/blob/main/docs/Literature_Survey.pdf) | [Word](https://github.com/SampratiSinha/fitness-pose-correction/blob/main/docs/Literature_Survey.docx)
 - [MediaPipe vs OpenPose results (spreadsheet, download)](https://github.com/SampratiSinha/fitness-pose-correction/raw/main/docs/HPE_Comparison_MediaPipe_vs_OpenPose.xlsx)
 
 ## License
